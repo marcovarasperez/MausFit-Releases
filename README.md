@@ -26,9 +26,8 @@ Para actualizar, instala la versión nueva encima: tus datos se conservan. Aun a
 ## Permisos
 
 - **Cámara y fotos:** solo para tus fotos de progreso, si las haces.
-- **Micrófono:** Android lo pide por la librería de sonido de los avisos; MausFit no graba nada.
 - **Vibración y sonido:** avisos del descanso.
-- **Internet:** solo para descargar la IA y abrir enlaces externos.
+- **Internet:** para descargar la IA, abrir enlaces externos y guardar la copia automática, si la activas.
 
 ## Aviso de salud
 
