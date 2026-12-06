@@ -18,10 +18,10 @@ Para actualizar, instala la versión nueva encima: tus datos se conservan. Aun a
 
 ## Privacidad
 
-- Tus datos (perfil, entrenos, medidas y notas) se guardan **solo en tu teléfono**, en una base de datos cifrada.
-- MausFit **no tiene servidores**: no envía tus datos a nadie ni los vende.
-- La IA del Ratón Sabio funciona dentro del teléfono. Solo se usa internet para descargarla una vez.
-- La copia de seguridad es opcional y va cifrada con tu contraseña.
+- Tus datos (perfil, entrenos, medidas y notas) se guardan **en tu teléfono**, en una base de datos cifrada.
+- MausFit **no tiene servidores** ni vende tus datos. Solo salen del móvil si activas una copia o compartes tu informe.
+- La IA del Ratón Sabio funciona dentro del teléfono. Solo necesita internet para descargarse una vez.
+- Las copias son opcionales y se cifran en el móvil. La automática va a una carpeta privada de tu Google Drive; MausFit no ve el resto de tu Drive.
 
 ## Permisos
 
