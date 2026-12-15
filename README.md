@@ -16,6 +16,28 @@ Descarga el archivo `.apk` de la última versión en **[Releases](../../releases
 
 Para actualizar, instala la versión nueva encima: tus datos se conservan. Aun así, guarda antes una copia en *Ajustes › Mis datos*.
 
+## ¿Es segura? Por qué sale un aviso al instalarla
+
+Al descargar o instalar MausFit, tu móvil o tu PC puede avisar de que el archivo podría ser peligroso. **Ese aviso general no significa que hayan encontrado un virus:** significa que la app no viene de una tienda y que el sistema no conoce a quien la ha hecho.
+
+- **En Android:** el navegador avisa con cualquier archivo `.apk`, y Android pide permiso para instalar apps que no vienen de Google Play. Play Protect también puede avisar de que no conoce al desarrollador.
+- **En Windows:** SmartScreen muestra «editor desconocido» porque el programa no tiene un certificado de firma, que es de pago.
+
+### Qué hace y qué no hace
+
+- **Sin anuncios, analítica ni rastreadores.**
+- **Tus datos se quedan en tu dispositivo.** Solo salen si activas la copia en tu Google Drive, que va cifrada, o si compartes algo tú.
+- **En Android no pide acceso a contactos, ubicación, SMS, llamadas ni micrófono.** Los que usa están en [Permisos](#permisos).
+- **Solo se conecta por su cuenta a** GitHub, para ver si hay una versión nueva. Si tú lo activas, también a Hugging Face (para descargar la IA) y a Google (para la copia).
+
+### Cómo comprobarlo
+
+1. **Descárgala solo desde [Releases](../../releases/latest).** Si te llega por otro sitio, no la instales.
+2. **Compara el código SHA-256** de tu archivo con el que aparece en Releases. Si no es idéntico, no es el original. En Windows se ve con `Get-FileHash` y el nombre del archivo, en PowerShell.
+3. **Analízala tú:** sube el archivo a [VirusTotal](https://www.virustotal.com), que lo revisa con decenas de antivirus.
+
+Si el aviso dice que contiene un **virus concreto**, no la instales y escribe a mausfitcontacto@gmail.com. ¿Prefieres no instalar nada? Usa la [versión web](https://mausfit.github.io/app/).
+
 ## Privacidad
 
 - Tus datos (perfil, entrenos, medidas y notas) se guardan **en tu teléfono**, en una base de datos cifrada.
@@ -27,7 +49,8 @@ Para actualizar, instala la versión nueva encima: tus datos se conservan. Aun a
 
 - **Cámara y fotos:** solo para tus fotos de progreso, si las haces.
 - **Vibración y sonido:** avisos del descanso.
-- **Internet:** para descargar la IA, abrir enlaces externos y guardar la copia automática, si la activas.
+- **Notificaciones:** solo la de la sesión en curso, para volver a ella. Es opcional.
+- **Internet:** para saber si hay una versión nueva, descargar la IA, abrir enlaces externos y guardar la copia automática, si la activas.
 
 ## Aviso de salud
 
