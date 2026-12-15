@@ -14,13 +14,14 @@ Descarga el archivo `.apk` de la última versión en **[Releases](../../releases
 2. Si Android lo pide, permite **instalar apps de origen desconocido** para tu navegador o gestor de archivos. Es normal en apps que no vienen de Google Play.
 3. Pulsa **Instalar**.
 
-Para actualizar, instala la versión nueva encima: tus datos se conservan. Aun así, guarda antes una copia en *Ajustes › Mis datos*.
+Para actualizar, pulsa «Actualizar» cuando MausFit te avise de una versión nueva (desde la 1.0.5). Si tienes la 1.0.4 o una anterior, instala la versión nueva encima. Tus datos se conservan; aun así, guarda antes una copia en *Ajustes › Mis datos*.
 
 ## ¿Es segura? Por qué sale un aviso al instalarla
 
 Al descargar o instalar MausFit, tu móvil o tu PC puede avisar de que el archivo podría ser peligroso. **Ese aviso general no significa que hayan encontrado un virus:** significa que la app no viene de una tienda y que el sistema no conoce a quien la ha hecho.
 
-- **En Android:** el navegador avisa con cualquier archivo `.apk`, y Android pide permiso para instalar apps que no vienen de Google Play. Play Protect también puede avisar de que no conoce al desarrollador.
+- **En Android:** el navegador avisa con cualquier archivo `.apk`, y Android pide permiso para instalar apps que no vienen de Google Play. Play Protect también puede avisar de que no conoce al desarrollador o recomendar analizar la app.
+- **En móviles Xiaomi:** al actualizar desde la propia app puede salir «Aplicación peligrosa» con el motivo «Fuente de instalación peligrosa». Ese motivo se refiere a que la actualización no viene de una tienda. Puedes pulsar «Analizar» para comprobarla.
 - **En Windows:** SmartScreen muestra «editor desconocido» porque el programa no tiene un certificado de firma, que es de pago.
 
 ### Qué hace y qué no hace
@@ -50,7 +51,8 @@ Si el aviso dice que contiene un **virus concreto**, no la instales y escribe a 
 - **Cámara y fotos:** solo para tus fotos de progreso, si las haces.
 - **Vibración y sonido:** avisos del descanso.
 - **Notificaciones:** solo la de la sesión en curso, para volver a ella. Es opcional.
-- **Internet:** para saber si hay una versión nueva, descargar la IA, abrir enlaces externos y guardar la copia automática, si la activas.
+- **Instalar aplicaciones:** solo para instalar las versiones nuevas de MausFit cuando pulsas «Actualizar». Android te pide autorizarlo la primera vez y confirmar cada instalación.
+- **Internet:** para saber si hay una versión nueva y descargarla, descargar la IA, abrir enlaces externos y guardar la copia automática, si la activas.
 
 ## Aviso de salud
 
